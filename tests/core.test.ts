@@ -8,6 +8,7 @@ import {
 import { fetchRepos } from "@/lib/github";
 import { config, hasAsset, verifiedHackathons } from "@/data/config";
 import { validateContact } from "@/components/sections/Contact";
+import { featuredProjects } from "@/data/featuredProjects";
 import type { Repo } from "@/types";
 const repo: Repo = {
   name: "dev-track-",
@@ -60,6 +61,15 @@ describe("curation", () => {
     expect(
       fallbackProjects().filter((p) => p.repo === "student-resume-builder"),
     ).toHaveLength(1));
+  it("includes Campus Cart with its verified deployment", () => {
+    const campusCart = featuredProjects.find(
+      (project) => project.repo === "campus-cart-capstone-project-of-web-development",
+    );
+    expect(campusCart?.liveUrl).toBe(
+      "https://campus-cart-capstone-project-of-web.vercel.app/",
+    );
+    expect(campusCart?.tags).toContain("Full Stack");
+  });
 });
 describe("GitHub", () => {
   beforeEach(() => sessionStorage.clear());
