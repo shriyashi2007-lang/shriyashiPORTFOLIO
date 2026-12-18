@@ -110,5 +110,21 @@
     "owner": {
       "login": "shriyashi2007-lang"
     }
+  },
+  {
+    "name": "campus-cart-capstone-project-of-web-development",
+    "description": "Campus marketplace frontend paired with an Express API foundation.",
+    "language": "JavaScript",
+    "homepage": "https://campus-cart-capstone-project-of-web.vercel.app/",
+    "html_url": "https://github.com/shriyashi2007-lang/campus-cart-capstone-project-of-web-development",
+    "updated_at": null,
+    "topics": [],
+    "size": null,
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "owner": {
+      "login": "shriyashi2007-lang"
+    }
   }
 ]
