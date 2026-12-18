@@ -1,99 +1,137 @@
-# Shriyashi — Developer Portfolio
+<div align="center">
 
-Welcome to my personal developer portfolio: [shriyashi-portfolio-h15w.vercel.app](https://shriyashi-portfolio-h15w.vercel.app/).
+<img src="https://capsule-render.vercel.app/api?type=waving&color=71856A&height=180&section=header&text=Shriyashi&fontSize=58&fontColor=FFF8EA&fontAlignY=38&animation=fadeIn" alt="Shriyashi profile header" />
 
-I’m Shriyashi, a Computer Science Engineering student and full-stack developer interested in data analytics, AI, and thoughtful user experiences. This portfolio brings together my projects, technical skills, learning journey, achievements, and ways to connect.
+# Shriyashi
 
-The site is built with React, TypeScript, Vite, Tailwind CSS, and custom CSS animation. It includes a responsive editorial layout, interactive project galleries, skills and tools sections, a timeline of my story, contact actions, and a magical fairy opening transition.
+### Full-Stack Developer | Data Analyst | Computer Science Engineering Student
 
-Source repository: https://github.com/shriyashi2007-lang/shriyashiPORTFOLIO
+[Portfolio](https://shriyashi-portfolio-h15w.vercel.app/) · [GitHub](https://github.com/shriyashi2007-lang) · [Email](mailto:shriyashi2007@gmail.com)
 
-### Featured work
+</div>
 
-- [Campus Cart](https://campus-cart-capstone-project-of-web.vercel.app/) — full-stack campus marketplace
-- [DevTrack](https://dev-track-nszh.vercel.app/) — DSA and coding practice platform
-- [AI Productivity Dashboard](https://ai-productivity-dashboard-taupe.vercel.app/) — focused productivity workspace
-- [Student Resume Builder](https://student-resume-builder.vercel.app/) — downloadable resume generator
-- [Student Scoreboard](https://student-scoreboard-five.vercel.app/) — student performance dashboard
-- Async Weather Tracker, Weather Data Visualizer, and Trinethra Feedback Analyzer
+<img align="left" width="170" src="https://raw.githubusercontent.com/shriyashi2007-lang/shriyashi/main/github-profile-girl-sticker.svg" alt="Animated girl developer sticker" />
 
-### Skills
+## About Me
 
-Python, Java, JavaScript, TypeScript, SQL, React, Tailwind CSS, FastAPI, Express, REST APIs, MySQL, Pandas, NumPy, Tableau, Excel, Git, GitHub, Figma, and data visualization.
+I am a Computer Science Engineering student at K.R. Mangalam University, currently pursuing my B.Tech from 2025 to 2029. I build practical, user-focused applications across full-stack development, data analytics, artificial intelligence, and dashboard design.
 
-The current theme follows the latest textile reference supplied on 26 October: velvet burgundy, antique gold, ivory, and lotus rose. The supplied image frames the page, with an original subtle SVG grain over the interior. Core styles live in `src/styles/theme.css`, and textile-specific decoration in `src/styles/heritage.css`. The hero phone and botanical sculpture are original CSS artwork. This replaces the earlier charcoal/seafoam direction.
+My work combines clean interfaces, reliable APIs, practical analytics, and accessible digital experiences. I am currently pursuing Computer Science Engineering and building projects across full-stack development, AI, and data visualization.
 
-Browser contact tests start an isolated second development server with a mock endpoint. They verify configured form validation, loading, success and failure without sending real messages.
+## What I Work With
 
-![Dark editorial portfolio preview](docs/preview.png)
+### Programming and Data
 
-## Magical opening
+Python, Java, JavaScript, TypeScript, SQL, HTML5, CSS3, Pandas, NumPy, Excel, Tableau, data visualization, and business intelligence dashboards.
 
-A reference-inspired transparent fairy enters from beyond the **right edge**, travels in broad looping arcs across the **entire viewport toward the left**, and exits beyond the left edge. She remains upright without tilting and is sized to 92% of the viewport height. The shallow vertical flight keeps her tall silhouette in view. Glowing flower petals and sparkling blossoms accompany her, with a short sparkle flourish before the actual portfolio opens through an expanding circular wipe. There is no centred orbit card, forest photograph or separate welcome headline. The full-page transition lasts about 5.9 seconds and is not a network-loading indicator.
+### Full-Stack Development
 
-Visitors can choose **Skip to portfolio** or press **Escape**. Keyboard focus stays within the welcome while it is open, then returns to the site. Scrolling and background interaction are restored on dismissal. Visitors who prefer reduced motion open the portfolio immediately. Ordinary in-page navigation does not replay the welcome.
+React, Vite, Tailwind CSS, FastAPI, Express, REST APIs, MySQL, responsive design, frontend architecture, and backend integration.
 
-The transparent character is `public/assets/fairy/fairy-cutout.png`, generated from the supplied reference with a fully opaque embroidered ivory gown. The original reference is retained separately as `forest-fairy.png` and is not used by the intro. The viewport-scaled Bézier flight path, timing and flowers are in `src/components/ui/FairyWelcome.tsx`; CSS motion-path and circular-mask styling are in `src/styles/fairy-welcome.css`. Run `node scripts/review-fairy.mjs` against the local dev server to capture the desktop/mobile transition and record `artifacts/fairy-cross-screen.webm`.
+### Tools and Foundations
 
-![Lotus-pink fairy welcome](docs/fairy-welcome.png)
+Git, GitHub, VS Code, Jupyter Notebook, Figma, data structures and algorithms, object-oriented programming, DBMS, operating systems, and computer networks.
 
-## Run locally
+<div align="center">
 
-Requires Node 22.12+ (verified using Node 24).
+<img src="https://raw.githubusercontent.com/shriyashi2007-lang/shriyashi/main/github-profile-skills.svg" alt="Moving technical skills ticker" width="100%" />
 
-```sh
-npm install
-npm run dev
-```
+</div>
 
-Build and preview: `npm run build`, then `npm run preview` (http://127.0.0.1:4173).
+## Project Orbit
 
-## Configuration
+The projects below form the core of my portfolio. The circular layout represents how I move between frontend experiences, backend systems, analytics, and AI while keeping the portfolio at the center.
 
-Copy `.env.example` to `.env`. The exact GitHub username `shriyashi2007-lang` is already verified from the supplied project links and used by default. `VITE_GITHUB_USERNAME` overrides it. To disable live GitHub integration, set `config.github.username` to an empty string. No network request is made in that case. Vite environment changes require a restart/rebuild.
+<div align="center">
 
-Identity, education, experience, certificate records, optional social links, SIH 2026 status, phone visibility and academic project descriptions live in `src/data/config.ts`. Never add private GitHub tokens to `VITE_` environment variables; they become public in browser code. Optional GitHub authentication requires a separately secured server proxy.
+<img src="https://raw.githubusercontent.com/shriyashi2007-lang/shriyashi/main/github-project-sphere.svg" alt="Shriyashi project sphere" width="100%" />
 
-Set `VITE_CONTACT_ENDPOINT` to your Formspree HTTPS form endpoint, such as the endpoint from your Formspree dashboard. This implementation supports Formspree JSON submissions. The form uses required field validation, a honeypot, a 12-second timeout and real delivery responses. Without an endpoint, it shows an email link and cannot pretend to send a message. Other contact providers require adapting the request to their documented schema.
+</div>
 
-## Add your assets
+<div align="center">
 
-No resume PDF, profile image, project screenshots or certificates were present in the supplied attachments. The app deliberately disables missing asset links. Add files, then restart/rebuild so the build-time asset inventory updates.
+<table>
+<tr>
+<td align="center"><a href="https://dev-track-nszh.vercel.app/"><b>DevTrack</b></a><br />DSA practice</td>
+<td align="center">↗</td>
+<td align="center"><a href="https://ai-productivity-dashboard-taupe.vercel.app/"><b>AI Productivity</b></a><br />AI workspace</td>
+</tr>
+<tr>
+<td align="center">↖</td>
+<td align="center"><a href="https://shriyashi-portfolio-h15w.vercel.app/"><b>SHRIYASHI</b></a><br />Portfolio hub</td>
+<td align="center">↘</td>
+</tr>
+<tr>
+<td align="center"><a href="https://campus-cart-capstone-project-of-web.vercel.app/"><b>Campus Cart</b></a><br />Full-stack marketplace</td>
+<td align="center">↙</td>
+<td align="center"><a href="https://student-scoreboard-five.vercel.app/"><b>Student Scoreboard</b></a><br />Analytics dashboard</td>
+</tr>
+</table>
 
-| Asset                   | Exact path                                        | Configuration                                                                          |
-| ----------------------- | ------------------------------------------------- | -------------------------------------------------------------------------------------- |
-| Resume PDF              | `public/resume/Shriyashi_Resume.pdf`              | Automatically enables view/download actions                                            |
-| Optional portrait       | `public/assets/profile/profile.webp`              | 800×1000 preferred; replaces the monogram automatically                                |
-| SIH 2025 certificate    | `public/assets/certificates/sih-2025.pdf`         | Set the matching `config.certifications[].file` to `/assets/certificates/sih-2025.pdf` |
-| Arambhathon certificate | `public/assets/certificates/arambhathon-2025.pdf` | Set matching `.file`                                                                   |
-| Deloitte certificate    | `public/assets/certificates/deloitte-forage.pdf`  | Set matching `.file`                                                                   |
-| SIH 2026 certificate    | `public/assets/certificates/sih-2026.pdf`         | Confirm `config.sih2026.status` and add a certificate record before enabling           |
-| Project screenshots     | `public/assets/projects/<exact-repo-name>.webp`   | 1600×1000, preferably ≤250 KB; loaded automatically                                    |
-| Social preview          | `public/og.png`                                   | Supplied, 1200×630                                                                     |
+</div>
 
-`npm run optimize-images` converts PNG/JPEG files under `public/assets` into WebP (max width 1600px). Inspect the resulting sizes before publishing. Only PDFs are supported for certificate viewing in this version; PDFs open in a separate tab. Do not configure image certificates without adding an accessible viewer.
+<div align="center">
 
-## Curate projects
+[Student Resume Builder](https://student-resume-builder.vercel.app/) · [Async Weather Tracker](https://github.com/shriyashi2007-lang/async-Weather-Tracker) · [Weather Data Visualizer](https://github.com/shriyashi2007-lang/weather-data-visualizer-) · [Trinethra Feedback Analyzer](https://github.com/shriyashi2007-lang/Supervisor-Feedback-Analyzer-Trinethra-Module)
 
-`src/data/featuredProjects.ts` contains eight unique repositories from the supplied list, including Campus Cart. The duplicate resume builder link is intentionally included once. Titles, descriptions and tags were checked against repository READMEs where available; see `repository-evidence.json` and `DECISIONS.md`. Campus Cart's deployed demo is `https://campus-cart-capstone-project-of-web.vercel.app/`. Never add a demo URL without checking it.
+</div>
 
-Live repositories are filtered and scored by `src/lib/curate.ts`. Up to 12 README checks inform scoring. Six projects show initially, with a show-all button for additional results. Network failures show all eight curated fallback cards; academic projects without verified repository matches appear in an expandable area with no invented links. Missing screenshots use original, explicitly labelled typographic artwork. They are not represented as product screenshots.
+## Featured Projects
 
-## Verify
+| Project | Description | Links |
+| --- | --- | --- |
+| [Campus Cart](https://campus-cart-capstone-project-of-web.vercel.app/) | Full-stack campus marketplace for discovering student essentials, with a React frontend and Express API foundation. | [Live demo](https://campus-cart-capstone-project-of-web.vercel.app/) · [Source](https://github.com/shriyashi2007-lang/campus-cart-capstone-project-of-web-development) |
+| [DevTrack](https://dev-track-nszh.vercel.app/) | DSA and coding practice platform focused on consistency, progress, and spaced repetition. | [Live demo](https://dev-track-nszh.vercel.app/) · [Source](https://github.com/shriyashi2007-lang/dev-track-) |
+| [AI Productivity Dashboard](https://ai-productivity-dashboard-taupe.vercel.app/) | Productivity workspace combining tasks, notes, and an AI assistant. | [Live demo](https://ai-productivity-dashboard-taupe.vercel.app/) · [Source](https://github.com/shriyashi2007-lang/Ai-Productivity-Dashboard) |
+| [Student Resume Builder](https://student-resume-builder.vercel.app/) | Resume generator that formats student details and supports PDF downloads. | [Live demo](https://student-resume-builder.vercel.app/) · [Source](https://github.com/shriyashi2007-lang/student-resume-builder) |
+| [Student Scoreboard](https://student-scoreboard-five.vercel.app/) | Student performance dashboard with visual analytics and CSV tools. | [Live demo](https://student-scoreboard-five.vercel.app/) · [Source](https://github.com/shriyashi2007-lang/Student-Scoreboard) |
+| Async Weather Tracker | Asynchronous city weather search with API integration and search history. | [Source](https://github.com/shriyashi2007-lang/async-Weather-Tracker) |
+| Weather Data Visualizer | Python application for exploring and visualizing weather data. | [Source](https://github.com/shriyashi2007-lang/weather-data-visualizer-) |
+| Trinethra Feedback Analyzer | AI-assisted transcript analysis with evidence extraction and rubric scoring. | [Source](https://github.com/shriyashi2007-lang/Supervisor-Feedback-Analyzer-Trinethra-Module) |
 
-```sh
-npm run lint
-npx tsc --noEmit
-npm run test
-npm run build
-npx playwright install chromium
-npm run test:e2e
-```
+## Portfolio Dashboard
 
-Playwright starts the preview server automatically. Screenshots are written to `artifacts/portfolio-{360,768,1280,1920}.png`. `artifacts/verification.md` records the measured results and remaining limitations. Unit tests cover filtering, scoring, caching, timeouts, GitHub errors, asset guards and contact validation. Component tests cover actual configured contact delivery states. Browser tests mock GitHub deterministically.
+The portfolio includes interactive sections for my projects, skills, tools, story, achievements, and contact information. Visit the live site to explore the complete visual dashboard:
 
-## Deploy
+<div align="center">
 
-For Vercel, import `shriyashi2007-lang/shriyashiPORTFOLIO`, use the repository root directory, choose Vite as the framework, `npm run build` and `dist`. Add the environment variables above. `vercel.json` supplies an SPA rewrite and asset caching. Netlify can use the repository root with the supplied `netlify.toml`. If deploying from the original DevTrack workspace instead, select its `portfolio/` subfolder as the root.
+[Open my portfolio dashboard](https://shriyashi-portfolio-h15w.vercel.app/)
 
-No site has been deployed and no live portfolio URL is claimed. After deployment, configure the final absolute Open Graph image URL and canonical URL, recheck external links, and rerun Lighthouse against the real site. Files in `/assets` are cached for one year; rename manually supplied image assets when changing them, or purge the deployment cache.
+</div>
+
+## GitHub Activity
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=shriyashi2007-lang&show_icons=true&hide_border=true&title_color=71856A&icon_color=71856A&text_color=52604D&bg_color=FFF9F5&rank_icon=github" alt="Shriyashi GitHub statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shriyashi2007-lang&layout=compact&hide_border=true&title_color=71856A&text_color=52604D&bg_color=FFF9F5" alt="Shriyashi top languages" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com?user=shriyashi2007-lang&hide_border=true&background=FFF9F5&ring=71856A&fire=A8B89A&currStreakLabel=71856A&sideLabels=52604D&dates=6E5960" alt="Shriyashi GitHub contribution streak" />
+
+<br />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shriyashi2007-lang&bg_color=FFF9F5&color=52604D&line=71856A&point=A8B89A&area=true&hide_border=true" alt="Shriyashi GitHub activity graph" />
+
+</div>
+
+## Currently Learning
+
+Advanced full-stack architecture, practical data analytics, business intelligence, AI-assisted applications, API design, and scalable frontend systems.
+
+## Contact
+
+I am open to internships, collaborative projects, and opportunities where I can contribute through full-stack development, data analysis, and thoughtful product engineering.
+
+Email: [shriyashi2007@gmail.com](mailto:shriyashi2007@gmail.com)
+
+Portfolio: [shriyashi-portfolio-h15w.vercel.app](https://shriyashi-portfolio-h15w.vercel.app/)
+
+GitHub: [github.com/shriyashi2007-lang](https://github.com/shriyashi2007-lang)
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=71856A&height=100&section=footer" alt="Profile footer" />
+
+</div>
