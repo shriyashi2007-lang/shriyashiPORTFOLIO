@@ -31,3 +31,4 @@
 - Formspree is the implemented provider. An absent endpoint renders a direct-email state. Web3Forms and EmailJS are not advertised as functional without adapters.
 - Missing resume cannot satisfy the prompt’s “resume returns 200” test honestly. The implemented verification instead checks that missing resume actions are disabled. Add the actual file to enable both preview and download.
 - Deployment needs a hosting destination/account configuration and is left documented, not claimed. Open Graph image paths are relative until a real domain is available.
+- Campus Cart was added to the curated portfolio projects after its GitHub repository exposed the verified deployment `https://campus-cart-capstone-project-of-web.vercel.app/`. Its card uses the full-stack label and falls back to the portfolio's original artwork system until a project screenshot is supplied.
