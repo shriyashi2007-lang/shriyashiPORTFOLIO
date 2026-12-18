@@ -58,9 +58,9 @@ No resume PDF, profile image, project screenshots or certificates were present i
 
 ## Curate projects
 
-`src/data/featuredProjects.ts` contains seven unique repositories from the supplied list. The duplicate resume builder link is intentionally included once. Titles, descriptions and tags were checked against repository READMEs where available; see `repository-evidence.json` and `DECISIONS.md`. The four demo URLs were read from repository metadata and returned HTTP 200 during verification. Never add a demo URL without checking it.
+`src/data/featuredProjects.ts` contains eight unique repositories from the supplied list, including Campus Cart. The duplicate resume builder link is intentionally included once. Titles, descriptions and tags were checked against repository READMEs where available; see `repository-evidence.json` and `DECISIONS.md`. Campus Cart's deployed demo is `https://campus-cart-capstone-project-of-web.vercel.app/`. Never add a demo URL without checking it.
 
-Live repositories are filtered and scored by `src/lib/curate.ts`. Up to 12 README checks inform scoring. Six projects show initially, with a show-all button for additional results. Network failures show all seven curated fallback cards; academic projects without verified repository matches appear in an expandable area with no invented links. Missing screenshots use original, explicitly labelled typographic artwork. They are not represented as product screenshots.
+Live repositories are filtered and scored by `src/lib/curate.ts`. Up to 12 README checks inform scoring. Six projects show initially, with a show-all button for additional results. Network failures show all eight curated fallback cards; academic projects without verified repository matches appear in an expandable area with no invented links. Missing screenshots use original, explicitly labelled typographic artwork. They are not represented as product screenshots.
 
 ## Verify
 
