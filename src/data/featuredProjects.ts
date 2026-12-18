@@ -68,6 +68,16 @@ export const featuredProjects = [
     color: "blue",
     liveUrl: "https://async-weather-tracker-jade.vercel.app",
   },
+  {
+    repo: "campus-cart-capstone-project-of-web-development",
+    title: "Campus Cart",
+    description:
+      "A full-stack campus marketplace for discovering student essentials with a responsive shopping experience.",
+    tags: ["React", "JavaScript", "Express", "Full Stack"],
+    art: "cart",
+    color: "peach",
+    liveUrl: "https://campus-cart-capstone-project-of-web.vercel.app/",
+  },
 ] as const;
 export const hiddenRepos: string[] = [];
 // Verified absent via GitHub on 25 October 2026; avoid a known failing request.
