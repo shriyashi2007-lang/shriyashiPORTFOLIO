@@ -1,8 +1,25 @@
-The welcome fairy now stands still on the left, upright at 92% of the screen height. Sparkling flowers and the circular portfolio reveal remain.
-
 # Shriyashi — Developer Portfolio
 
-A standalone React 18 + TypeScript portfolio for Shriyashi. Source repository: https://github.com/shriyashi2007-lang/shriyashiPORTFOLIO. Originally developed in a separate `portfolio/` folder alongside DevTrack; this repository contains only the portfolio.
+Welcome to my personal developer portfolio: [shriyashi-portfolio-h15w.vercel.app](https://shriyashi-portfolio-h15w.vercel.app/).
+
+I’m Shriyashi, a Computer Science Engineering student and full-stack developer interested in data analytics, AI, and thoughtful user experiences. This portfolio brings together my projects, technical skills, learning journey, achievements, and ways to connect.
+
+The site is built with React, TypeScript, Vite, Tailwind CSS, and custom CSS animation. It includes a responsive editorial layout, interactive project galleries, skills and tools sections, a timeline of my story, contact actions, and a magical fairy opening transition.
+
+Source repository: https://github.com/shriyashi2007-lang/shriyashiPORTFOLIO
+
+### Featured work
+
+- [Campus Cart](https://campus-cart-capstone-project-of-web.vercel.app/) — full-stack campus marketplace
+- [DevTrack](https://dev-track-nszh.vercel.app/) — DSA and coding practice platform
+- [AI Productivity Dashboard](https://ai-productivity-dashboard-taupe.vercel.app/) — focused productivity workspace
+- [Student Resume Builder](https://student-resume-builder.vercel.app/) — downloadable resume generator
+- [Student Scoreboard](https://student-scoreboard-five.vercel.app/) — student performance dashboard
+- Async Weather Tracker, Weather Data Visualizer, and Trinethra Feedback Analyzer
+
+### Skills
+
+Python, Java, JavaScript, TypeScript, SQL, React, Tailwind CSS, FastAPI, Express, REST APIs, MySQL, Pandas, NumPy, Tableau, Excel, Git, GitHub, Figma, and data visualization.
 
 The current theme follows the latest textile reference supplied on 26 October: velvet burgundy, antique gold, ivory, and lotus rose. The supplied image frames the page, with an original subtle SVG grain over the interior. Core styles live in `src/styles/theme.css`, and textile-specific decoration in `src/styles/heritage.css`. The hero phone and botanical sculpture are original CSS artwork. This replaces the earlier charcoal/seafoam direction.
 
